@@ -1,0 +1,26 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Generated
+*.g.dart
+*.freezed.dart
+
+# Env and secrets
+.env
+android/key.properties
+*.keystore
+*.jks
+google-services.json
+ios/Runner/GoogleService-Info.plist
+
+# Supabase local
+.supabase/
